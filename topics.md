@@ -2524,6 +2524,7 @@
 
 ## others 
 
+- [ZuodaoTech/everyone-can-use-english](https://github.com/ZuodaoTech/everyone-can-use-english) - 人人都能用英语
 - [eternity4719/HowToLiveBetter](https://github.com/eternity4719/HowToLiveBetter) - 高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论文与官方文件。
 - [nohello-net/site](https://github.com/nohello-net/site) - 
 - [kequach/uniqlo-sales-alerter](https://github.com/kequach/uniqlo-sales-alerter) - A Python web server that monitors Uniqlo sales and notifies you when items match your criteria
@@ -2853,7 +2854,7 @@
 - [hakimel/reveal.js](https://github.com/hakimel/reveal.js) - The HTML Presentation Framework
 - [welkineins/tw-google-styleguide](https://github.com/welkineins/tw-google-styleguide) - Google 開源專案風格指南 (繁體中文版)
 - [fuzzdb-project/fuzzdb](https://github.com/fuzzdb-project/fuzzdb) - Dictionary of attack patterns and primitives for black-box application fault injection and resource discovery.
-- [jenkinsci/zap-plugin](https://github.com/jenkinsci/zap-plugin) - The OWASP ZAP Jenkins Plugin extends the functionality of the ZAP security tool into a CI Environment.
+- [jenkinsci/zap-plugin](https://github.com/jenkinsci/zap-plugin) - This repo is no longer supported and should not be used.
 - [wuduhren/flow-of-taipei](https://github.com/wuduhren/flow-of-taipei) - Taipei bus data visualization. 台北公車資料視覺化.
 - [max923/viewpanda](https://github.com/max923/viewpanda) - A chrome extension let you have more information from google reviews before ordering in foodpanda.
 - [cs50/ap-2020](https://github.com/cs50/ap-2020) - 
